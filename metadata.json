@@ -1,0 +1,6 @@
+{
+  "name": "Abuqelemsis Gifts",
+  "description": "A focused retail merchandising, purchase approval, inventory tracking, financial analytics, and POS system for Abuqelemsis Books and Spiritual Gifts (አቡቀለምሲስ).",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
