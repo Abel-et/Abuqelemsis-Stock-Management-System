@@ -89,7 +89,8 @@ export async function uploadImageToCloud(
     formData.append('image', compressedFile);
 
     // Call server upload route
-    const token = localStorage.getItem('abu_auth_token');
+    // ✅ Fixed code:
+    const token = localStorage.getItem('token') || localStorage.getItem('abu_auth_token');
     const response = await fetch('/api/upload-image', {
       method: 'POST',
       headers: {
